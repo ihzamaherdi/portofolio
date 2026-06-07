@@ -1,0 +1,30 @@
+.home-page {
+  min-height: 100vh;
+  position: relative;
+}
+
+.home-page::before {
+  content: '\25C6';
+  position: fixed;
+  top: 100px;
+  right: 30px;
+  font-size: 1.5rem;
+  color: var(--accent-gold);
+  opacity: 0.08;
+  animation: itemFloat 5s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.home-page::after {
+  content: '\25C6';
+  position: fixed;
+  bottom: 100px;
+  left: 30px;
+  font-size: 2rem;
+  color: var(--accent-green);
+  opacity: 0.06;
+  animation: itemFloat 7s ease-in-out infinite reverse;
+  pointer-events: none;
+  z-index: 0;
+}
